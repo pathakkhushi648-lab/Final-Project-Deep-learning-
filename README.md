@@ -363,6 +363,4 @@ This practical project provided valuable hands-on experience in Deep Learning, C
 
 ---
 
-**Developed as part of the Deep Learning Practical Examination – Set C**
-
 **Author:** Swarna Pathak
