@@ -12,6 +12,10 @@ The objective is to understand the complete machine learning workflow, including
 
 The project also emphasizes clean code, reproducibility, model interpretation, and practical understanding of Deep Learning concepts.
 
+The project demonstrates how Transformer components work together, from converting text into tokens to processing attention, learning contextual representations, and generating predictions.
+
+It also compares different Transformer architectures and explores how decoding strategies and KV-cache influence the text-generation process.
+
 ## Project Objectives
 
 - Understand and implement different Deep Learning architectures.
@@ -356,10 +360,6 @@ The demonstration includes the implementation, model architectures, visualizatio
 ## Acknowledgement
 
 This project was completed as part of the **Deep Learning Practical Examination – Set C** at **Red & White Skill Education**.
-
-I would like to express my gratitude to my instructors for their guidance and support throughout the learning and implementation process.
-
-This practical project provided valuable hands-on experience in Deep Learning, Computer Vision, Neural Networks, Time-Series Forecasting, and Natural Language Processing.
 
 ---
 
