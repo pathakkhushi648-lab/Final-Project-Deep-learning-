@@ -2,8 +2,6 @@
 
 ## Project Overview
 
-This repository contains five practical mini-projects developed as part of the **Deep Learning Practical Examination – Set C**, conducted by **Red & White Skill Education**.
-
 The project demonstrates the practical implementation of fundamental Deep Learning and Computer Vision techniques using Python and popular machine learning frameworks.
 
 Each practical focuses on a different area of artificial intelligence, including neural network development, image processing, handwritten digit recognition, time-series forecasting, and natural language processing using pre-trained Transformer models.
